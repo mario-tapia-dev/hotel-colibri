@@ -1,0 +1,3 @@
+spyne==2.14.0
+lxml
+zeep
